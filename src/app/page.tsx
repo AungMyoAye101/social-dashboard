@@ -17,8 +17,6 @@ export default function Home() {
       <Button>Hello</Button>
       <Button variant={'destructive'}>Hello</Button>
       <Button variant={'secondary'} size={'sm'}>Hello</Button>
-
-
       <Card className="w-full max-w-sm">
         <CardHeader>
           <CardTitle>Login to your account</CardTitle>
